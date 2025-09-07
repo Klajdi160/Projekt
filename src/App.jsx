@@ -41,7 +41,7 @@ function App() {
     <div className="font-sans bg-gray-100 min-h-screen flex flex-col">
       {/* Header */}
       <header className="bg-blue-700 text-white p-6 shadow-md">
-        <h1 className="text-3xl font-bold text-center">Shitje Makinash</h1>
+        <h1 className="text-3xl font-bold text-center">AutoDoc</h1>
       </header>
 
       {/* Kërkimi */}
@@ -90,7 +90,7 @@ function App() {
 
       {/* Footer */}
       <footer className="bg-blue-700 text-white p-4 text-center mt-auto">
-        <p>© 2025 Shitje Makinash</p>
+        <p>© 2025 AutoDoc</p>
       </footer>
     </div>
   );
